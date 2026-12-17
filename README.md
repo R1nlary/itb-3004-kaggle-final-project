@@ -1,3 +1,26 @@
+# Credit-card default risk · ITB-3004 final project (target: A level)
+
+**Report:** [PROJECT.md](PROJECT.md) · **Defence outline:** [defence/outline.md](defence/outline.md) · **Data:** [Kaggle – Default of Credit Card Clients](https://www.kaggle.com/datasets/uciml/default-of-credit-card-clients-dataset) (CC0)
+
+The project predicts whether a credit-card client defaults next month. It compares a dummy baseline and a rule baseline with logistic regression, random forest and LightGBM on shared stratified CV folds, then evaluates the selected model once on an untouched 20 % holdout. The A-level part replicates van den Goorbergh et al. (2022) on class-imbalance corrections.
+
+| folder | contents |
+|---|---|
+| `src/credit_ml.py` | data loading, split, pipelines, metrics (shared by all notebooks) |
+| `notebooks/01–04` | EDA → model comparison → final test → paper experiment (run in order) |
+| `reports/results`, `reports/figures` | every table and plot produced by the notebooks |
+| `scripts/` | `download_data.py` (SHA-256 checked), `run_all.sh` (full reproduction) |
+| `tests/` | unit tests for the calibration metrics and leakage guards |
+
+```bash
+uv venv -p 3.12 .venv && source .venv/bin/activate && uv pip install -r requirements.txt
+bash scripts/run_all.sh
+```
+
+---
+
+*The original course instructions follow.*
+
 # ITB-3004 Final Project · Kaggle challenge
 
 **Deadline: 21 December 2026 at 23:59 (UTC+05:00).** The Final Project is worth 40% of the course grade.
