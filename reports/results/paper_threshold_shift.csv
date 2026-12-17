@@ -1,0 +1,3 @@
+,threshold,sensitivity,specificity
+RUS-corrected LR @ 0.5,0.5,0.6353362215106423,0.7749184099299128
+uncorrected LR @ shifted threshold,0.21482147603592722,0.6353362215106423,0.7752394200417313
