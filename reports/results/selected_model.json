@@ -1,0 +1,6 @@
+{
+  "selected": "random_forest",
+  "lgbm_num_leaves": 15,
+  "logreg_alpha": 100.0,
+  "threshold_f1_oof": 0.2956293671383554
+}
