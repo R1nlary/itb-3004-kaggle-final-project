@@ -1,0 +1,3 @@
+,rows,defaults,default_rate
+development (CV),24000,5309,0.22120833333333334
+test holdout,6000,1327,0.22116666666666668
